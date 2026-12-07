@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/quantum-chess",
+  "branch": "main",
+  "title": "Quantum Chess",
+  "description": "Chess with quantum moves (superposition and entanglement) built with pygame, python-chess and Qiskit. Fork of an SRMIST project.",
+  "accent": "#a61e4d",
+  "app": null
+}
